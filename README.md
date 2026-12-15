@@ -75,3 +75,4 @@ Yes. Depth is mapped to the mod wheel and rate to an assignable CC, and 2026.2 a
 Eastwest, Hollywood Solo Cello, and related marks are trademarks of Eastwest Sounds, Inc. Windows is a trademark of Microsoft Corporation. This page describes the Windows desktop release and is not affiliated with or endorsed by Eastwest Sounds.
 
 <!-- m:b4ff03910f -->
+
